@@ -209,19 +209,43 @@
 /* ===== Responsive Design ===== */
 
 @media (max-width: 600px) {
+
   .app-container {
     padding: 20px 12px;
   }
 
   .todo-card {
     width: 100%;
-    padding: 20px;
+    padding: 20px 15px;
   }
 
   .title {
     font-size: 26px;
   }
 
+  /* Counter cards */
+  .task-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 12px 3px;
+    overflow-wrap: anywhere;
+  }
+
+  .stat-card p {
+    font-size: 11px;
+  }
+
+  .stat-card h2 {
+    font-size: 20px;
+  }
+
+  /* Task cards */
   .task-item {
     flex-direction: column;
     align-items: stretch;
@@ -231,19 +255,7 @@
     justify-content: flex-start;
   }
 
-  .task-stats {
-    gap: 7px;
-  }
-
-  .stat-card {
-    padding: 12px 5px;
-  }
-
-  .stat-card p {
-    font-size: 11px;
-  }
-
-  .stat-card h2 {
-    font-size: 21px;
+  .task-info {
+    width: 100%;
   }
 }
