@@ -14,7 +14,7 @@
 /* ===== Main To-Do Card ===== */
 
 .todo-card {
-  background-color: white;
+  background-color: #ffffff;
   width: 450px;
   max-width: 100%;
   padding: 30px;
@@ -40,8 +40,14 @@
   border: 1px solid #d1d5db;
   padding: 12px;
   font-size: 16px;
+  background-color: #ffffff;
+  color: #333333;
   box-sizing: border-box;
   outline: none;
+}
+
+.task-input::placeholder {
+  color: #9ca3af;
 }
 
 .task-input:focus {
@@ -72,15 +78,18 @@
 
 .task-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin: 25px 0;
+  width: 100%;
 }
 
 .stat-card {
+  min-width: 0;
   padding: 15px 8px;
   border-radius: 10px;
   text-align: center;
+  box-sizing: border-box;
 }
 
 .stat-card p {
@@ -90,22 +99,43 @@
 }
 
 .stat-card h2 {
+  display: block;
   font-size: 25px;
+  font-weight: 700;
   margin: 0;
+  opacity: 1;
 }
+
+/* Total Card */
 
 .total-card {
   background-color: #eef2ff;
+}
+
+.total-card p,
+.total-card h2 {
   color: #4338ca;
 }
 
+/* Completed Card */
+
 .completed-card {
   background-color: #dcfce7;
+}
+
+.completed-card p,
+.completed-card h2 {
   color: #15803d;
 }
 
+/* Pending Card */
+
 .pending-card {
   background-color: #fef3c7;
+}
+
+.pending-card p,
+.pending-card h2 {
   color: #b45309;
 }
 
@@ -121,6 +151,7 @@
   background-color: #f9fafb;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
+  box-sizing: border-box;
 }
 
 /* ===== Task Information ===== */
@@ -161,6 +192,8 @@
   border-radius: 8px;
   outline: none;
   box-sizing: border-box;
+  background-color: #ffffff;
+  color: #333333;
 }
 
 .edit-input:focus {
@@ -223,7 +256,8 @@
     font-size: 26px;
   }
 
-  /* Counter cards */
+  /* Counter Cards */
+
   .task-stats {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -243,9 +277,11 @@
 
   .stat-card h2 {
     font-size: 20px;
+    font-weight: 700;
   }
 
-  /* Task cards */
+  /* Task Cards */
+
   .task-item {
     flex-direction: column;
     align-items: stretch;
@@ -257,5 +293,9 @@
 
   .task-info {
     width: 100%;
+  }
+
+  .task-actions button {
+    padding: 9px 12px;
   }
 }
