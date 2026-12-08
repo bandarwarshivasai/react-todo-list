@@ -1,0 +1,249 @@
+
+/* ===== Main Application ===== */
+
+.app-container {
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* ===== Main To-Do Card ===== */
+
+.todo-card {
+  background-color: white;
+  width: 450px;
+  max-width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+}
+
+/* ===== Heading ===== */
+
+.title {
+  font-size: 32px;
+  color: #333333;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* ===== Add Task Input ===== */
+
+.task-input {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.task-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 4px rgba(99, 102, 241, 0.4);
+}
+
+/* ===== Add Button ===== */
+
+.add-btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background-color: #6366f1;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #4f46e5;
+}
+
+/* ===== Task Statistics ===== */
+
+.task-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.stat-card {
+  padding: 15px 8px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-card p {
+  font-size: 13px;
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+
+.stat-card h2 {
+  font-size: 25px;
+  margin: 0;
+}
+
+.total-card {
+  background-color: #eef2ff;
+  color: #4338ca;
+}
+
+.completed-card {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.pending-card {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+/* ===== Individual Task Card ===== */
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+/* ===== Task Information ===== */
+
+.task-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-info p {
+  margin: 8px 0;
+}
+
+.task-text {
+  font-weight: 500;
+  color: #374151;
+  overflow-wrap: anywhere;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #9ca3af;
+  overflow-wrap: anywhere;
+}
+
+.task-status {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* ===== Edit Input ===== */
+
+.edit-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #6366f1;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.edit-input:focus {
+  box-shadow: 0 0 5px rgba(99, 102, 241, 0.3);
+}
+
+/* ===== Task Action Buttons ===== */
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.task-actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: opacity 0.2s;
+}
+
+.delete-btn {
+  background-color: #3f4444;
+}
+
+.complete-btn {
+  background-color: #16a34a;
+}
+
+.edit-btn {
+  background-color: #3b82f6;
+}
+
+.save-btn {
+  background-color: #6366f1;
+}
+
+.task-actions button:hover {
+  opacity: 0.8;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 20px 12px;
+  }
+
+  .todo-card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .task-actions {
+    justify-content: flex-start;
+  }
+
+  .task-stats {
+    gap: 7px;
+  }
+
+  .stat-card {
+    padding: 12px 5px;
+  }
+
+  .stat-card p {
+    font-size: 11px;
+  }
+
+  .stat-card h2 {
+    font-size: 21px;
+  }
+}
